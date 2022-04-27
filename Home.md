@@ -19,4 +19,10 @@ masculine:
 ## Adjectives
 
 
+### 2-1-2
+
+- itype, gen "ή", ""
+
+
+
 ## Verbs
