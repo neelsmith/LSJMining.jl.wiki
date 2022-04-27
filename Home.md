@@ -4,7 +4,7 @@ Notes on patterns in morphological data
 
 ### Second declension
 
-μασξυλινε·
+masculine:
 
 - type, pos "", "ὁ"
     - label ends in "ός"
