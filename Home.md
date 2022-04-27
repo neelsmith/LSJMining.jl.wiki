@@ -13,6 +13,8 @@ masculine:
 ### Third declension
 
 - itype, gender "έως", "ὁ", label ends in "εύς"
+- itype, gender "εως", "ὁ" or "ἡ"
+
 
 
 
