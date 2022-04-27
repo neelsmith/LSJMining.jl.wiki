@@ -19,9 +19,14 @@ masculine:
 ## Adjectives
 
 
-### 2-1-2
+### 3-ending 2-1-2
 
 - itype, gen "ή", ""
+
+
+### 2-ending (common-neuter)
+
+- itype, pos  "ον", "",
 
 
 
