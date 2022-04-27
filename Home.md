@@ -14,3 +14,9 @@ masculine:
 
 - itype, gender "έως", "ὁ", label ends in "εύς"
 
+
+
+## Adjectives
+
+
+## Verbs
