@@ -26,10 +26,11 @@ masculine:
 - itype, gen "ή", ""
 
 
-### 2-ending (common-neuter)
+### 2-ending patterns (common-neuter)
 
 - itype, pos  "ον", "",
-
+- itype, pos "ές", ""
+- itype, pos "ες", ""
 
 
 ## Verbs
