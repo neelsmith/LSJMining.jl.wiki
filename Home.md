@@ -7,8 +7,16 @@ Notes on patterns in morphological data
 masculine:
 
 - type, pos "", "ὁ"
-    - label ends in "ός"
-    - label ends in "ος"
+    - label ends in "ός" ✅
+    - label ends in "ος" ✅
+
+neut:
+
+- type, pos "", "τό"
+    - label ends in "όν" ✅
+    - label ends in "ον" ✅
+
+
 
 ### Third declension
 
