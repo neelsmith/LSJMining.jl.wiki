@@ -29,8 +29,9 @@ masculine:
 ### 2-ending patterns (common-neuter)
 
 - itype, pos  "ον", "",
-- itype, pos "ές", ""
-- itype, pos "ες", ""
+- itype, pos "ές", "", label ends in "ής"
+- itype, pos "ες", "", label ends in "ης"
+
 
 
 ## Verbs
