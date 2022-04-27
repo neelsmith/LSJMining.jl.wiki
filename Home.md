@@ -4,6 +4,12 @@ Notes on patterns in morphological data
 
 ### Second declension
 
+μασξυλινε·
+
+- type, pos "", "ὁ"
+    - label ends in "ός"
+    - label ends in "ος"
+
 ### Third declension
 
 - itype, gender "έως", "ὁ", label ends in "εύς"
