@@ -7,6 +7,9 @@
 
 ## Possible prefixes
 
+
+All of the following prefixes appear in *LSJ* with δείκνυμι !
+
 - ἀνα
 - ἀνεπ
 - ἀνταπ
