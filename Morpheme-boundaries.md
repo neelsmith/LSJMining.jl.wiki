@@ -7,35 +7,12 @@
 
 ## Possible prefixes
 
+List of prefix candidates is in `compounding-prefixes.txt`
 
-All of the following prefixes appear in *LSJ* with δείκνυμι !
+Use `morphemebounds.jl` script to split up verbs between compounds and simplex
 
-- ἀνα
-- ἀνεπ
-- ἀνταπ
-- ἁντεπι
-- ἀπο
-- δια
-- ἐκ
-- ἐξανα
-- ἐπι
-- κατα
-- παρα
-- παρεπι
-- προαπο
-- προ
-- προεπι
-- προσαπο
-- προσ
-- προσεπι
-- προσκατα
-- προσπαρα
-- προσυπο
-- προϋπο
-- συνανα
-- συναπο
-- συν
-- συνεν
-- συνεπι
-- συνυπο
-- ὑπο
+Map simplex entries to their labels: this is in `simplex.txt`
+
+### TBD
+
+There are more compounds in δια
