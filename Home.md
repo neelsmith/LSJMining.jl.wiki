@@ -3,7 +3,5 @@
 ## Recognizing stems from patterns in LSJ markup
 
 - nouns: [[Noun-stem-patterns]]
-- adjectives: 
-
-
-## Verbs
+- adjectives: [[Adjective-stem-patterns]]
+- verbs:
