@@ -1,3 +1,4 @@
+- nouns: [[Noun-stem-patterns]]
 
 ## Adjectives
 
