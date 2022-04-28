@@ -13,7 +13,7 @@ Use `morphemebounds.jl` script to split up verbs between compounds and simplex
 
 Map simplex entries to their labels: this is in `simplex.txt`
 
-### TBD
+### TBD: requiring manual disambiguation
 
-ἀμφ and ἀν require manual disambiguation
-
+- ἀμφ and ἀν require manual disambiguation
+- αντιόω
