@@ -4,4 +4,8 @@
 
 - nouns: [[Noun-stem-patterns]]
 - adjectives: [[Adjective-stem-patterns]]
-- verbs:
+- verbs: [[Verb-stem-patterns]]
+
+## Morpheme boundaries in compound verbs
+
+
