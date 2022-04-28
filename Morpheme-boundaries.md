@@ -15,4 +15,5 @@ Map simplex entries to their labels: this is in `simplex.txt`
 
 ### TBD
 
-There are more compounds in δια
+ἀμφ and ἀν require manual disambiguation
+
