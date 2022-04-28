@@ -16,4 +16,5 @@ Map simplex entries to their labels: this is in `simplex.txt`
 ### TBD: requiring manual disambiguation
 
 - ἀμφ and ἀν require manual disambiguation
+- ἀπ
 - αντιόω
