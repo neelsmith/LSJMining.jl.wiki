@@ -1,9 +1,9 @@
-## Nouns
+
 
 Notes on patterns in morphological data
 
 
-### Second declension
+## Second declension
 
 masculine:
 
@@ -19,7 +19,7 @@ neut:
 
 
 
-### Third declension
+## Third declension
 
 - itype, gender "έως", "ὁ", label ends in "εύς"
 - itype, gender "εως", "ὁ" or "ἡ"
