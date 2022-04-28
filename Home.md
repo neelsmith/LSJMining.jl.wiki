@@ -31,7 +31,7 @@ neut:
 
 ### 3-ending 2-1-2
 
-- itype, gen "ή", ""
+- itype, gen "ή" or "η", "" ✅
 
 
 ### 2-ending patterns (common-neuter)
