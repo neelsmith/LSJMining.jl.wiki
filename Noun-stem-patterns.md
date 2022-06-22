@@ -2,6 +2,10 @@
 
 Notes on patterns in morphological data
 
+## First declension
+
+- feminines in -η ✅
+- maculines ✅
 
 ## Second declension
 
