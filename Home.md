@@ -14,9 +14,13 @@ This seems to get them:
 ```
 filter(v) do m
        m.pos == "adv." &&
-       isempty(m.itype )
+       isempty(m.itype ) &&
+       ! endswith(m.lemma, "ως") &&
+       ! endswith(m.lemma, "ῶς") 
 end
 ```
+
+
 
 ## Morpheme boundaries in compound verbs
 
