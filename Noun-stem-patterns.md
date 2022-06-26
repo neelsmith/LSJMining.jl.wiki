@@ -28,6 +28,6 @@ neut:
 - itype, gender "έως", "ὁ", label ends in "εύς"
 - itype, gender "εως", "ὁ" (or a single entry in "ἡ").  
 - itype, gender "εως", "": assume masculine
-- itype, gender "εως", "οἱ"
+- itype, gender "εως", "οἱ" in one entry is bad parse of makeup
 
 
